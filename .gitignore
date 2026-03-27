@@ -39,3 +39,4 @@ Thumbs.db
 
 # Generated presentations
 *.pptx
+generated_assets/
