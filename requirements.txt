@@ -1,0 +1,4 @@
+python-pptx
+langchain-groq
+langgraph
+python-dotenv
